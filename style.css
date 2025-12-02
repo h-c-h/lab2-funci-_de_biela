@@ -1,0 +1,222 @@
+body{
+    background-color: pink;
+    margin:0;
+    padding: 0;
+}
+
+.div1{
+    margin:0;
+    background-color: #faefff;
+    width:100%;
+    height:25vh;
+    display: flex; /* Usamos flexbox para centrar el contenido */
+    justify-content: center; /* Centra el texto horizontalmente */
+    align-items: center; /* Centra el texto verticalmente */
+    position: relative; /* Para permitir el z-index */
+    z-index: 1; /* Menor z-index */
+}
+img{
+    margin-top:-15px;
+    height: 300px;
+}
+.image{
+    margin:20px;
+}
+.imagen16{
+    height: 500px;
+}
+.image17{
+    height: 400px;
+}
+
+.div2{
+    width:100%;
+    height:15vh;
+}
+.tresd {
+    width: 100%;
+    margin-top: 10px;
+    height: 20vh; /* Ajustar el tamaño según lo necesites */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* Necesario para aplicar z-index */
+    z-index: 10; /* Asegura que esté adelante */
+}
+
+model-viewer {
+    width: 24%; /* Ajustar al tamaño que prefieras */
+    height: 300px;
+}
+.text-container{
+    margin:auto;
+    width: 50%;
+    margin-top: 1%;
+    padding: 1px
+}
+.objetivo{
+    margin:auto;
+    width: 50%;
+    margin-top: 2%;
+}
+.herramientas{
+    margin:auto;
+    width: 50%;
+    margin-top: 2%;
+    padding: 2px
+}
+.div5{
+    background-color: pink;
+    height: 100%;
+}
+.div3{
+    width:100%;
+    height:40vh;
+    background-color: #faefff;
+}
+.div4{
+    width:100%;
+    height:1190px;
+    background-color: #faefff;
+}
+.div6{
+    width:100%;
+    height:265vh;
+    background-color: #faefff;
+    padding: 1px;
+}
+.div7{
+    background-color: pink;
+    width:100%;
+    height:180vh;
+    padding: 1px;
+}
+.div8{
+    width:100%;
+    height:238vh;
+    background-color: #faefff;
+    padding: 1px;
+}
+.div66{
+    width:100%;
+    height:254vh;
+    background-color: #faefff;
+    padding: 1px;
+}
+.div9{
+    background-color: pink;
+    width:100%;
+    height:122vh;
+    padding: 1px;
+}
+.div10{
+    background-color: pink;
+    width:100%;
+    height:145vh;
+    padding: 1px;
+}
+.div12{
+    width:100%;
+    height:26vh;
+    background-color: #faefff;
+    padding: 1px;
+}
+.div13{
+    background-color: pink;
+    width:100%;
+    height:15vh;
+    padding: 1px;
+}
+.div14{
+    width:100%;
+    height:20vh;
+    background-color: #faefff;
+    padding: 1px;
+}
+.conclusiones{
+    margin:auto;
+    width: 50%;
+}
+.recomendaciones{
+    margin:auto;
+    width: 50%;
+}
+.dificul{
+    margin:auto;
+    width: 50%;
+}
+
+.pruebass{
+    margin:auto;
+    width: 50%;
+}
+
+.impre{
+    margin:auto;
+    width: 50%;
+}
+.Impresion{
+    margin:auto;
+    width: 50%;
+}
+.preparacion{
+    margin:auto;
+    width: 50%;
+}
+.Ensamble{
+    margin:auto;
+    width: 50%;
+}
+.etapas{ 
+    margin:auto;
+    width: 50%;
+    margin-top: 2%;
+}
+img{
+    margin-top:10px;
+    margin-left:20px;
+    border-radius: 15px;
+}
+.fuente{
+    text-align: center;
+}
+li{
+    padding:1px;
+}
+
+
+.video11{
+    margin-left: 80px;
+    border-radius: 15px;
+}
+.video12{
+    margin-top: 20px;
+    margin-left: 250px;
+    border-radius: 35px;
+    padding: 20px;
+}
+*{ box-sizing: border-box; }
+img, video{
+  max-width: 100%;
+  display: block;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.div4, .div6, .div7, .div8, .div66, .div9, .div10, .div12, .div13, .div14{
+  height: auto !important;
+  min-height: 0 !important;
+}
+.text-container, .objetivo, .herramientas, .etapas, .preparacion,
+.Impresion, .impre, .Ensamble, .pruebass, .dificul,
+.recomendaciones, .conclusiones{
+  width: min(100% - 24px, 900px) !important;
+  margin: 0 auto !important;
+}
+model-viewer{
+  width: min(95%, 420px) !important;
+  height: 260px !important;
+}
+@media (max-width: 768px){
+  body{ font-size: 15px; }
+  model-viewer{ height: 220px !important; }
+}

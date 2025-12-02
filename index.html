@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Xiomara</title>
+</head>
+<body>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+
+        <div class="div2"></div>
+    <div class="div1">
+        <img src="TITULO.png">
+    </div>
+    <div class="tresd"><model-viewer src="BIELAS23.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    
+</model-viewer>
+
+</div>
+
+
+    <div class="div3">
+    <div class="text-container">
+        <p><b>1.	INTRODUCCIÓN</b></p>
+        <p>El presente informe documenta el proceso de fundición en arena realizado para la 
+            fabricación de una biela de motor automotriz, seleccionada como pieza de estudio por 
+            su relevancia funcional dentro de los sistemas mecánicos y su geometría técnicamente 
+            desafiante. La biela es un componente fundamental del motor, encargado de transmitir 
+            el movimiento lineal del pistón hacia el cigüeñal, por lo que presenta superficies 
+            críticas, cavidades circulares y uniones que requieren precisión. 
+            Para garantizar una fundición adecuada y evitar deformaciones durante el moldeo, la 
+            pieza fue dividida en cuatro segmentos: 
+            <ul>
+                <li>Dos correspondientes al cabezal de la biela (el ojo grande donde va el 
+cojinete). </li>
+                <li>Y dos pertenecientes a la tapa de la biela, la cual usualmente se desmonta en 
+motores reales para permitir el acople al cigüeñal. </li>
+            </ul>
+            Esta división permitió no solo mejorar la precisión dimensional, sino también facilitar 
+el ensamblaje final mediante soldadura, replicando prácticas industriales de 
+fabricación por secciones cuando se trabaja con geometrías complejas. 
+Con el fin de obtener patrones consistentes y reproducibles, cada una de las cuatro 
+piezas fue impresa en 3D utilizando filamento PLA. Posteriormente, dichos modelos 
+fueron empleados como patrones para la elaboración de moldes en caja abierta, 
+combinando arena sílica, bentonita y agua en proporciones adecuadas para lograr la 
+cohesión, permeabilidad y compactación necesarias. 
+El objetivo del trabajo es analizar el proceso completo de fundición, evaluando sus 
+etapas, los desafíos presentados y la calidad del producto final, para comprender de 
+manera integral los principios prácticos del moldeo en arena. Este informe se presenta 
+bajo un enfoque investigativo, documentando los hallazgos, dificultades y 
+aprendizajes derivados del laboratorio. 
+        </p>
+    </div>
+    </div>
+
+
+    <div class="objetivo">
+        <p><b>2.	OBJETIVOS:</b></p>
+        <p><b>Objetivo general</b>:Investigar, documentar y ejecutar el proceso de fundición en caja abierta para la 
+fabricación de una biela automotriz dividida en cuatro partes, aplicando principios de 
+moldeo en arena y técnicas de diseño y fabricación digital.</p>
+        <p><b>Objetivos específicos:</b></p>
+        <p>
+            <ul>
+                <li>Modelar digitalmente la biela y segmentarla en cuatro piezas aptas para 
+fundición. </li>
+                <li>Fabricar los patrones mediante impresión 3D con PLA, asegurando estabilidad 
+dimensional.</li>
+            <li>Preparar una mezcla de arena, bentonita y agua con características adecuadas 
+de compactación. </li>
+            <li>Elaborar moldes en caja abierta empleando los patrones impresos. </li>
+            <li>Fundir aluminio y verterlo en los moldes bajo condiciones seguras y 
+controladas. </li>
+            <li>Evaluar la calidad final de las piezas fundidas e identificar defectos o 
+desviaciones.</li>
+            </ul>
+        </p>
+    </div>
+    <div class="div4">
+    <div class="herramientas">
+
+
+        <p><b>3.	HERRAMIENTAS, EQUIPOS Y MATERIALES:</b></p>
+        <ul>
+            <li>Modelos 3D impresos en PLA (4 piezas divididas de la brida):Se utilizaron como 
+patrones físicos para generar las cavidades en la arena. El PLA ofrece estabilidad 
+dimensional y una superficie adecuada para obtener moldes limpios.
+<img class="image"src="image.png"></li>
+            <li>Arena sílica (base del molde): Constituye el material principal del molde. Su resistencia térmica y granulometría controlada permiten definir la forma de la pieza y soportar el metal fundido.
+            <img class="image"src="image2.png">
+            <li>Bentonita (aglutinante):Actúa como elemento cohesivo al mezclarse con la arena y el agua, proporcionando plasticidad y firmeza al molde durante la compactación y el desmoldeo. 
+            <img class="image"src="image3.png">
+            </li>
+            <li>Agua (activador de cohesión): Permite la activación de la bentonita, logrando que la mezcla de arena adquiera la humedad óptima para compactar sin desmoronarse.
+            <img class="image"src="image4.png">
+            </li>
+            <li>Caja de moldeo abierta (MDF 12  mm y 3MM): Estructura rígida utilizada para contener y compactar la mezcla de arena alrededor del patrón, generando el molde en una sola sección.
+            <img class="image"src="image5.png">
+            </li>
+            <li>Talco (agente desmoldante): Aplicado sobre los patrones impresos para reducir la adhesión entre el PLA y la arena, facilitando la extracción sin dañar la cavidad.
+                <img class="image"src="image6.png">
+            </li>
+            <li>Horno de alta temperatura: Equipo destinado a elevar la temperatura del aluminio hasta su punto de fusión, garantizando un calentamiento uniforme y seguro.
+            <img class="image"src="image7.png">
+            </li>
+            <li>Crisol y pinzas: El crisol sirve como recipiente para contener el aluminio durante la fusión; las pinzas permiten manipularlo sin riesgo durante el vertido.
+            </li>
+            <img class="image8"src="image8.png"> <img class="image9"src="image9.png">
+            <li>Tochos de aluminio: Materia prima metálica que se fundió para obtener las cuatro piezas de la biela. Su pureza influye directamente en la calidad de solidificación.
+            <img class="image"src="image10.png">
+            </li>
+            <li>Guantes y equipo de protección personal (EPP): Esenciales para asegurar condiciones seguras en el laboratorio, protegiendo contra calor, proyecciones de metal y contacto con materiales abrasivos.
+            <img class="image"src="image11.png">
+            </li>
+            <li>Apisonador: Herramienta manual utilizada para compactar la mezcla de arena–bentonita–agua dentro de la caja de moldeo, garantizando una densidad uniforme y una cavidad bien definida.
+            <img class="image"src="image12.png">
+            </li>
+            <li>Recipiente: Contenedor empleado para realizar la mezcla de arena con bentonita y agua, permitiendo su manipulación, homogeneización y transporte durante el proceso de preparación del molde.
+            <img class="image"src="image13.png">
+            </li>
+            <li>Impresora 3D: Equipo utilizado para fabricar los patrones físicos de las cuatro piezas de la biela. Permite obtener geometrías precisas con el material PLA, facilitando la generación de moldes exactos para la fundición.
+            <img class="image"src="image14.png">
+            </li>
+        </ul>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="div5">
+    <div class="etapas">
+        <p><b>4.	ETAPAS DEL TRABAJO:</b></p>
+        <p><b>4.1.  Selección y diseño de la pieza: </b></p>
+        <p>La pieza seleccionada fue la biela de un motor de automóvil, debido a su importancia en la transmisión de esfuerzos y su geometría compleja, que incluye un ojo grande para el cigüeñal, un ojo pequeño para el pistón y superficies curvas que requieren precisión.</p>
+        <p class="fuente">Imagen N° 1 - Biela de motor de automóvil</p>
+        <img src="image15.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>Para facilitar la fundición, la biela se dividió en cuatro partes equivalentes:</p>
+        <ul>
+            <li>Dos mitades del cabezal de la biela.</li>
+            <li>Dos mitades de la tapa de la biela.</li>
+        </ul>
+        <p>Esta segmentación permitió moldear y colar las piezas de manera más uniforme y controlada. </p>
+        <p class="fuente">Imagen N° 2 - Ficha técnica</p>
+        <img class="imagen16"src="image16.png">
+        
+        <p><b>4.2.	Modelado e impresión 3D:</b></p>
+        <p>Se diseñaron las cuatro secciones utilizando software Inventor, cuidando tolerancias y geometría. </p>
+        <p class="fuente">Imagen N° 3 - Layout técnico del cabezal de la biela </p>
+        <img class="image17"src="image17.png">
+        
+        <p class="fuente">Imagen N° 4 - Modelado en 3D del cabezal de la biela </p>
+        <img class="image18"src="image18.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 5 - Layout técnico de tapa de la biela</p>
+        <img class="image19"src="image19.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 6 - Modelado en 3D de tapa de la biela </p>
+        <img class="image20"src="image20.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p>Los modelos se exportaron a formato STL y fueron impresos en PLA, obteniendo patrones sólidos, estables y fáciles de desmoldar. Las impresiones se revisaron dimensionalmente para asegurar que representaran correctamente la geometría original de la biela.</p>
+        <p class="fuente">Imagen N° 7 - Vista de la biela en Bambu Lab</p>
+        <img class="image21"src="image21.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 8 - Biela impresa en 3D por mitades</p>
+        <img class="image22"src="image22.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p>De igual manera, se diseñan las cajas de fundición para el laboratorio con las siguientes medidas y se las fabrica mediante la máquina CNC de fresa utilizando madera MDF de 12 mm.</p>
+        <p class="fuente">Imagen N° 9 - Cajas de fundición</p>
+        <img class="image23"src="image23.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.3.	Preparación de la mezcla de moldeo:</b></p>
+        <p>La mezcla fue elaborada combinando arena sílica, bentonita y agua.</p>
+        <ul>
+            <li>Se cernió la arena para eliminar impurezas. </li>
+            <li>Se agregó bentonita como aglutinante. </li>
+            <li>El agua se integró gradualmente hasta lograr una textura compacta, homogénea y moldeable. </li>
+        </ul>
+        <p>El método requirió ensayo y error para alcanzar la humedad óptima. </p>
+        <p class="fuente">Imagen N° 10-Mezcla de moldeo</p>
+        <img class="image24"src="image24.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 11-Mezcla de moldeo</p>
+        <img class="image25"src="image25.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.4.	Moldeo en caja abierta:</b></p>
+        <p>Se colocaron las piezas impresas en la superficie de la caja abierta y se aplicó talco como desmoldante. Luego, la mezcla de arena se compactó en capas sucesivas mediante apisonado manual. Una vez completado el volumen de la caja, los patrones fueron retirados con cuidado para preservar la cavidad. </p>
+        <p class="fuente">Imagen N° 12 - Moldeo en caja abierta</p>
+        <img class="image26"src="image26.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 13 - Moldeo en caja abierta</p>
+        <img class="image27"src="image27.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 14 - Moldeo en caja abierta</p>
+        <img class="image28"src="image28.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.5.	Retiro de la Pieza del Molde:</b></p>
+        <p>Una vez que la caja fue llenada completamente con la mezcla de arena, se procedió a voltear la caja y al retiro de la pieza con sumo cuidado, con el objetivo de evitar cualquier deformación en las zonas creadas por el molde de la figura. </p>
+        <p class="fuente">Imagen N° 15 - Retiro de la Pieza del Molde</p>
+        <img class="image29"src="image29.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 16 - Retiro de la Pieza del Molde</p>
+        <img class="image30"src="image30.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.6.	Fundición del aluminio:</b></p>
+        <p>Los tochos fueron colocados en el crisol e introducidos en el horno hasta alcanzar la temperatura adecuada para la fusión. Se verificó la fluidez del metal antes de proceder al vertido.</p>
+        <p class="fuente">Imagen N° 17 - Fundición del aluminio</p>
+        <img class="image31"src="image31.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 18 - Fundición del aluminio</p>
+        <img class="image32"src="image32.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.7.	Vertido del aluminio en el molde:</b></p>
+        <p>Los tochos fueron colocados en el crisol e introducidos en el horno hasta alcanzar la temperatura adecuada para la fusión. Se verificó la fluidez del metal antes de proceder al vertido.</p>
+        <p class="fuente">Imagen N° 19 - Vertido del aluminio en el molde</p>
+        <img class="image33"src="image33.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 20 - Vertido del aluminio en el molde</p>
+        <img class="image34"src="image34.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 21 - Vertido del aluminio en el molde</p>
+        <img class="image35"src="image35.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.8.	Enfriamiento y extracción:</b></p>
+        <p>El molde se dejó reposar hasta que el aluminio solidificara completamente. Finalmente, las piezas fueron retiradas, limpiadas y preparadas para su 
+            análisis. </p>
+        <p class="fuente">Imagen N° 22 - Enfriamiento y extracción</p>
+        <img class="image36"src="image36.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 23 - Enfriamiento y extracción</p>
+        <img class="image37"src="image37.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.9.	Evaluación y Análisis de la Pieza:</b></p>
+        <p>Finalmente, se retiró la pieza ya solidificada del molde y se procedió a su evaluación y análisis. En esta etapa, se revisaron los factores de calidad y los detalles técnicos de la pieza, para asegurar que cumpliera con los requerimientos establecidos.</p>
+        <p class="fuente">Imagen N° 24 - Análisis de la Pieza</p>
+        <img class="image38"src="image38.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 25 - Análisis de la Pieza</p>
+        <img class="image39"src="image39.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>4.10.	Ensamblaje mediante soldadura:</b></p>
+        <p>Las cuatro piezas obtenidas se unieron mediante soldadura para reconstruir la geometría completa de la brida, validando la funcionalidad del diseño segmentado. </p>
+    </div>   
+    </div>
+
+
+
+    <div class="div6">
+    <div class="preparacion">
+        <p><b>5.	DIFICULTADES DEL PROCESO:</b></p>
+        <p><b>5.1.	Control de la humedad y proporción correcta de la mezcla (arena–bentonita–agua): </b></p>
+        <p>La primera dificultad se presentó al intentar obtener la consistencia adecuada en la mezcla de arena con bentonita y agua. Debido a la naturaleza del método, pequeñas variaciones en la humedad afectan directamente:</p>
+        <ul>
+            <li>La cohesión del molde, generando grietas o desmoronamientos. </li>
+            <li>La permeabilidad, lo que puede causar atrapamiento de gases en la pieza. </li>
+            <li>La compactación, indispensable para conservar la forma del patrón. </li>
+        </ul>
+        <p>Durante el laboratorio, la mezcla mostró inicialmente exceso de sequedad, lo cual dificultaba que la arena mantuviera las paredes laterales del molde. En una segunda prueba, el agua añadida fue excesiva, generando una mezcla demasiado plástica y pegajosa, que se adhería al patrón e impedía un desmoldeo limpio. Esto obligó a realizar ajustes sucesivos hasta lograr una textura compacta, ligeramente húmeda, que no se pegara a las manos y pudiera mantener una forma definida.</p>
+        <p class="fuente">Imagen N° 26 </p>
+        <img class="image40"src="image40.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 27 </p>
+        <img class="image41"src="image41.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>5.2.	Compactación insuficiente y desprendimiento de la cavidad al retirar el patrón 3D:</b></p>
+        <p>Un problema crítico ocurrió durante el desmoldeo: al extraer el patrón impreso en PLA, partes del molde tendían a levantarse o deformarse. Esto sucede cuando:</p>
+        <ul>
+            <li>La arena no está compactada uniformemente.</li>
+            <li>La humedad no está balanceada.</li>
+            <li>La geometría del patrón tiene curvas cerradas o salientes que “jalan” la arena.</li>
+        </ul>
+        <p>En nuestro caso, el cabezal y la tapa de la biela tenían geometrías con bordes y transiciones redondeadas que requerían una compactación más firme en zonas interiores. La falta de un apisonamiento uniforme en algunos sectores generó desprendimientos locales, obligando a reconstruir parte de la cavidad.</p>
+        <p class="fuente">Imagen N° 28 </p>
+        <img class="image42"src="image42.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>5.3.	Defectos generados por manipulación prematura y enfriamiento brusco de la pieza:</b></p>
+        <p>Otra dificultad significativa ocurrió durante la etapa posterior al vertido del aluminio fundido. Luego de llenar el molde, se procedió a retirar el exceso de aluminio de la superficie del molde utilizando una herramienta, lo cual generó vibraciones y movimientos no deseados sobre la arena aún caliente. Esta acción puede provocar:</p>
+        <ul>
+            <li>Microfisuras superficiales en la pieza. </li>
+            <li>Desplazamiento del metal líquido en zonas delgadas. </li>
+            <li>Formación de pequeñas cavidades o poros cerca de la superficie. </li>
+        </ul>
+        <p>Posteriormente, la pieza fue retirada del molde y sumergida rápidamente en agua fría, sin permitir que se realice una solidificación y estabilización térmica adecuada. Este choque térmico originó:</p>
+        <ul>
+            <li>Tensiones internas en el metal. </li>
+            <li>Formación de poros irregulares debido a la contracción repentina. </li>
+            <li>Deformaciones superficiales en áreas de espesor reducido. </li>
+        </ul>
+        <p>Estas condiciones ocasionaron imperfecciones visibles en el acabado final, las cuales podrían haberse evitado dejando que la pieza se enfríe completamente dentro del molde y evitando manipulación temprana durante la solidificación.</p>
+        <p class="fuente">Imagen N° 29 </p>
+        <img class="image43"src="image43.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 30 </p>
+        <img class="image44"src="image44.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>5.4.	Llenado incompleto del molde por insuficiente cantidad de aluminio fundido: </b></p>
+        <p>Durante una de las coladas, se presentó el problema de que el molde solo se llenó hasta la mitad, debido a que la cantidad de aluminio fundido en el crisol no fue suficiente para completar toda la cavidad. Este inconveniente generó una pieza defectuosa y sin forma definida, y se debió a varios factores:</p>
+        <ul>
+            <li>Cálculo insuficiente del volumen de aluminio requerido, ya que no se consideró el volumen total de la cavidad más la pérdida asociada al vertido. </li>
+            <li>Exceso de solidificación prematura, porque el vertido se hizo lentamente y el aluminio comenzó a enfriarse dentro del crisol antes de vaciarse completamente. </li>
+            <li>Falta de preparación previa del crisol, lo que obligó a verter el metal antes de tener suficiente volumen. </li>
+        </ul>
+        <p>El resultado fue una pieza incompleta que no cubrió toda la geometría del molde, perdiéndose detalles esenciales y quedando inutilizable para el ensamblaje final. Esta dificultad evidenció la importancia de fundir la cantidad exacta de aluminio, planificar el volumen necesario según la pieza y ejecutar un vertido continuo y uniforme.</p>
+        <p class="fuente">Imagen N° 31 </p>
+        <img class="image45"src="image45.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p><b>5.5.	Formación de rebabas y falta de definición en bordes debido al desbordamiento del metal:</b></p>
+        <p>Durante el vertido del aluminio fundido, se observó que parte del metal excedió ligeramente la cavidad del molde, acumulándose sobre las zonas superiores del contorno. Este desbordamiento generó rebabas y espesores no deseados en los bordes de la pieza fundida, lo cual se debió a varios factores: </p>
+        <ul>
+            <li>La cavidad del molde presentaba micro desniveles por compactación irregular. </li>
+            <li>El flujo del aluminio fue más rápido de lo previsto, provocando que el metal sobrepase ciertos límites del molde. </li>
+            <li>La ausencia de un sistema de canales (bebederos y mazarotas) hizo que el metal se distribuyera de forma menos controlada en la caja abierta.</li>
+        </ul>
+        <p>Como consecuencia, las piezas obtenidas mostraron bordes poco definidos y zonas que requieren mayor limpieza y desbaste. Este inconveniente también afectó la estética final y la precisión dimensional de la biela, complicando ligeramente su ensamblaje posterior mediante soldadura.</p>
+        <p class="fuente">Imagen N° 32 </p>
+        <img class="image46"src="image46.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+    </div>    
+    </div>
+
+
+
+
+
+    <div class="div7">
+    <div class="Impresion">
+        <p><b>6.	RECOMENDACIONES:</b></p>
+        <ul>
+            <li>Controlar adecuadamente la humedad de la mezcla (arena–bentonita–agua).  Una proporción incorrecta genera grietas, desprendimientos o adherencia excesiva al patrón. Se recomienda realizar pruebas previas hasta obtener una textura compacta, ligeramente húmeda y no pegajosa.</li>
+            <li>Aplicar talco de manera uniforme sobre los patrones rosados. Esto reduce la adhesión de la arena y permite un desmoldeo más limpio, evitando deformaciones en la cavidad del molde. </li>
+            <li>Compactar la arena de forma uniforme, especialmente en zonas curvas y angostas. La falta de compactación firme en los bordes interiores del cabezal y la tapa provoca desprendimientos o imperfecciones al retirar el patrón. </li>
+            <li>Utilizar un cincel pequeño para retirar el patrón y golpear suavemente sobre él. En lugar de jalar directamente el patrón rosado, se recomienda colocar un cincel delgado en la zona de apoyo del patrón y aplicar golpes pequeños y controlados para aflojarlo progresivamente. Esto reduce el riesgo de romper las paredes del molde y evitar deformar la cavidad. </li>
+            <li>Evitar manipular el molde después del vertido del aluminio. Retirar el exceso de metal o generar vibraciones mientras el aluminio aún está líquido puede provocar micro fisuras, porosidad o defectos superficiales. </li>
+            <li>Abrir el horno únicamente cuando la temperatura esté entre 800 °C y 900 °C.  Este rango garantiza que el aluminio se encuentre completamente fundido y con la fluidez adecuada para un vertido seguro y uniforme, evitando defectos por falta de temperatura o impurezas. </li>
+            <li>Permitir que la pieza se enfríe dentro del molde antes de sumergirla en agua. El enfriamiento brusco produce tensiones internas y pequeñas deformaciones. Es recomendable dejar solidificar completamente el aluminio dentro de la arena.</li>
+            <li>Retirar los patrones impresos en con movimientos verticales, sin torsión. La extracción brusca o lateral puede fracturar la arena compactada y obligar a reconstruir el molde.</li>
+        </ul>
+        <p class="fuente">Imagen N° 33 </p>
+        <img class="image47"src="image47.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 34 </p>
+        <img class="image48"src="image48.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+    </div>
+    </div>
+
+
+    <div class="div8">
+    <div class="impre">
+        <p><b>7.	PRESENTACIÓN DE LA PIEZA:</b></p>
+        <p>Las piezas obtenidas tras el proceso de fundición en arena corresponden a las cuatro secciones de la biela automotriz: dos mitades del cabezal y dos mitades de la tapa. Las imágenes registradas durante el laboratorio muestran que:</p>
+        <ul>
+            <li>Las geometrías principales se reprodujeron correctamente. </li>
+            <li>Las superficies presentan rugosidades propias del moldeo en arena. </li>
+            <li>Se observaron rebabas y pequeños defectos ocasionados por desbordamiento del metal y poros producidos por el choque térmico. </li>
+            <li>Las piezas fueron limpiadas, retirando restos de arena, y están listas para su ensamblaje mediante soldadura. </li>
+        </ul>
+        <p>Estas piezas representan de manera adecuada la forma general de la biela, permitiendo evaluar el desempeño del proceso de fundición empleado. </p>
+        <p class="fuente">Imagen N° 35 </p>
+        <img class="image49"src="image49.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 36 </p>
+        <img class="image50"src="image50.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 37 </p>
+        <img class="image51"src="image51.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+    </div>
+    </div>
+
+
+
+
+
+    <div class="div9">
+    <div class="Impresion">
+        <p><b>8.	CONCLUSIONES:</b></p>
+        <ul>
+            <li>El proceso de fundición en arena permitió fabricar satisfactoriamente las cuatro secciones de la biela automotriz, demostrando que la metodología aplicada es adecuada para reproducir piezas con geometría compleja en entornos de laboratorio. </li>
+            <li>Los patrones impresos proporcionaron estabilidad dimensional y precisión en la cavidad del molde, facilitando un modelo óptimo y una reproducción fiel de la forma original. </li>
+            <li>Las principales dificultades se relacionaron con el control de humedad de la mezcla, la compactación insuficiente, la extracción cuidadosa de los patrones, la manipulación prematura del aluminio fundido y el enfriamiento brusco, factores que influyeron en la aparición de poros, deformaciones y rebabas. </li>
+            <li>A pesar de los defectos observados, las piezas obtenidas cumplen con la geometría esperada y permitieron completar el proceso de análisis y ensamblaje, logrando los objetivos del laboratorio y proporcionando una comprensión integral del proceso de fundición en caja abierta. </li>
+        </ul>
+    </div>
+    </div>
+
+    <div class="div66">
+    <div class="Ensamble">
+        <p><b>9.	ANEXOS: </b></p>
+        <p>Práctica de fundición: </p>
+        <p class="fuente">Imagen N° 38 </p>
+        <img class="image52"src="image52.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 39 </p>
+        <img class="image53"src="image53.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 40 </p>
+        <img class="image54"src="image54.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+        <p class="fuente">Imagen N° 41 </p>
+        <img class="image55"src="image55.png">
+        <p class="fuente">Fuente: Elaboración propia </p>
+    </div>
+    </div>
+
+</body>
+</html>
